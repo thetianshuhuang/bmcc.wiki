@@ -1,6 +1,6 @@
 # LstsqResult: Least Squares Clustering Configuration Selection for MCMC Clustering Algorithms
 
-Implements Least Squares Clustering [(Dahl, 2006)]().
+Implements Least Squares Clustering [(Dahl, 2006)](References#4-dahl-2006).
 
 ## Initialization
 
@@ -32,7 +32,7 @@ res <- LstsqResult(sampler$data, sampler$hist, burn_in=100L)
 res <- sampler$select_lstsq(burn_in=100L)
 ```
 
-On initialization, the LstsqResult object will compute the least squares clustering [(Dahl, 2006)]() given the history. This exposes the following attributes:
+On initialization, the LstsqResult object will compute the least squares clustering [(Dahl, 2006)](References#4-dahl-2006) given the history. This exposes the following attributes:
 - ```num_clusters```: trace of the number of clusters across the sampler history
 - ```matrix```: pairwise probability matrix
 - ```residuals```: squared residuals between clustering configuration and pairwise probability matrix (Frobenius norm of matrix)
