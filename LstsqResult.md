@@ -17,6 +17,7 @@ res = LstsqResult(data, hist, burn_in=100)
 Instead of calling ```LstsqResult``` manually, ```GibbsMixtureModel``` has a binding ```GibbsMixtureModel.select_lstsq``` that wraps this class:
 
 **Python**:
+
 ```python
 res = bmcc.LstsqResult(sampler.data, sampler.hist, burn_in=100)
 # is equivalent to
@@ -24,6 +25,7 @@ res = sampler.select_lstsq(burn_in=100)
 ```
 
 **R**:
+
 ``R
 res <- LstsqResult(sampler$data, sampler$hist, burn_in=100L)
 # is equivalent to
@@ -46,6 +48,7 @@ If oracle information is available, the ```oracle``` (oracle assignments) and ``
 If no oracle information is available, the ground truths are used as the oracle values.
 
 **Python**:
+
 ```python
 res.evaluate(
     dataset.assignments,
@@ -60,6 +63,7 @@ res.clustering(plot=True)
 ```
 
 **R**:
+
 ```R
 res$evaluate(
     dataset$assignments,
