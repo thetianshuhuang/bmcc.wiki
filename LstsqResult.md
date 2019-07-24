@@ -70,11 +70,20 @@ res$evaluate(
     oracle = dataset$oracle,
     oracle_matrix = dataset$oracle_matrix)
 # Plot traces
-res$trace(plot = TRUE)
+res$trace(plot = TRUE)https://github.com/thetianshuhuang/bmcc/blob/master/preview/matrices.png
 # Plot pairwise membership and probability matrices
 res$matrices(plot = TRUE)
 # Plot clustering
 res$clustering(plot = TRUE)
 ```
 
+## Sample Plots
+
+### Trace
+![](https://github.com/thetianshuhuang/bmcc/blob/master/preview/trace.png)
+
+### Clustering Configuration
+![](https://github.com/thetianshuhuang/bmcc/blob/master/preview/scatter.png)
+
+### Pairwise Probability Matrices
 ![](https://github.com/thetianshuhuang/bmcc/blob/master/preview/matrices.png)
