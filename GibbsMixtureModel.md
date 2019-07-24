@@ -6,13 +6,13 @@ Currently, only collapsed gibbs samplers are implemented. Is is possible to exte
 The Gibbs sampler takes two models: a mixture model, and a component model. Currently, two component models and three component models are implemented. These models must be initialized before being passed to GibbsMixtureModel.
 
 Component Models:
-- [Wishart-Distributed Normal]()
-- [Symmetric Normal components]()
+- [Symmetric Normal components](https://github.com/thetianshuhuang/bmcc/wiki/Component-Models#symmetricnormal)
+- [Wishart-Distributed Normal](https://github.com/thetianshuhuang/bmcc/wiki/Component-Models#normalwishart)
 
 Mixture Models:
-- [DPM]()
-- [MFM]()
-- [Hybrid Model]()
+- [DPM](https://github.com/thetianshuhuang/bmcc/wiki/Mixture-Models#dpm-dirichlet-process-mixture-model)
+- [MFM](https://github.com/thetianshuhuang/bmcc/wiki/Mixture-Models#mfm-mixture-of-finite-mixtures)
+- [Hybrid Model](https://github.com/thetianshuhuang/bmcc/wiki/Mixture-Models#hybrid-dpm--mfm-hybrid)
 
 ## Using the Gibbs Sampler
 
