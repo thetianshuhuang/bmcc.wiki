@@ -8,12 +8,14 @@ Takes four arguments: the initial dirichlet parameter ```alpha```, a boolean ```
 
 **Python**:
 ```python
-mixture_model = bmcc.DPM(alpha=1, use_eb=False, convergence=0.01, eb_threshold=100)
+mixture_model = bmcc.DPM(
+    alpha=1, use_eb=True, convergence=0.01, eb_threshold=100)
 ```
 
 **R**:
 ```R
-mixture_model <- DPM(alpha = 1, use_eb = True, convergence = 0.01, eb_threshold = 100L)
+mixture_model <- DPM(
+    alpha = 1, use_eb = True, convergence = 0.01, eb_threshold = 100L)
 ```
 
 ## MFM (Mixture of Finite Mixtures)
@@ -22,12 +24,13 @@ See [(Miller & Harrison, 2018)](). Takes two arguments: the dirichlet mixing par
 
 **Python**:
 ```python
-mixture_model = bmcc.MFM(gamma=1, prior=lambda k: poisson.logpmf(k, 4))
+mixture_model = bmcc.MFM(
+    gamma=1, prior=lambda k: poisson.logpmf(k, 4))
 ```
 
 **R/reticulate**:
 ```R
 prior <- function(k) { dpois(k, 4, log = TRUE) }
-mixture_model <- MFM(gamma = 1, prior = py_func(prior))
+    mixture_model <- MFM(gamma = 1, prior = py_func(prior))
 ```
 
