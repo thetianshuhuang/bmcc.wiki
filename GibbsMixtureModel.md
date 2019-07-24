@@ -74,7 +74,7 @@ close(pb)
 
 ## Getting the Results
 
-Analyze results using the ```select_lstsq``` method, which returns a [```LstsqResult``` object]():
+Analyze results using the ```select_lstsq``` method, which returns a [```LstsqResult``` object](https://github.com/thetianshuhuang/bmcc/wiki/LstsqResult):
 
 **Python**:
 ```python
