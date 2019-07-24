@@ -19,7 +19,9 @@ mixture_model <- DPM(
 ```
 
 ## MFM (Mixture of Finite Mixtures)
-See [(Miller & Harrison, 2018)](). Takes two arguments: the dirichlet mixing parameter ```gamma```, and a log prior function ```prior``` on the number of clusters. ```gamma``` defaults to 1, and the prior defaults to ```poisson(mu=4)```.
+See [(Miller & Harrison, 2018)]().
+
+Takes two arguments: the dirichlet mixing parameter ```gamma```, and a log prior function ```prior``` on the number of clusters. ```gamma``` defaults to 1, and the prior defaults to ```poisson(mu=4)```.
 **NOTE**: Make sure that the prior is given in log form!
 
 **Python**:
@@ -28,9 +30,9 @@ mixture_model = bmcc.MFM(
     gamma=1, prior=lambda k: poisson.logpmf(k, 4))
 ```
 
-**R/reticulate**:
+**R**:
 ```R
 prior <- function(k) { dpois(k, 4, log = TRUE) }
-    mixture_model <- MFM(gamma = 1, prior = py_func(prior))
+mixture_model <- MFM(gamma = 1, prior = py_func(prior))
 ```
 
