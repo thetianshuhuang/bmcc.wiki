@@ -1,4 +1,4 @@
-# GibbsMixtureModel -- Gibbs Sampler for Bayesian Mixture Models
+# GibbsMixtureModel: Gibbs Sampler for Bayesian Mixture Models
 Currently, only collapsed gibbs samplers are implemented. Is is possible to extend this to a general gibbs sampler using the API (documentation todo), but for now, the core library only implements collapsed gibbs.
 
 ## Models
