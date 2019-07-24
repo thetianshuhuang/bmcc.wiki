@@ -9,5 +9,8 @@
 - [Component Models](Component-Models)
 - [Mixture Models](Mixture-Models)
 
+## API
+- [Adding Components and Mixtures using the abstract model API](Component-and-Mixture-API)
+
 ## References
 - [References](References)
