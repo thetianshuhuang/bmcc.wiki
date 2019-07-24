@@ -16,7 +16,7 @@ mixture_model <- DPM(
     alpha = 1, use_eb = True, convergence = 0.01, eb_threshold = 100L)
 ```
 
-## MFM (Mixture of Finite Mixtures)
+## MFM: Mixture of Finite Mixtures
 See [(Miller & Harrison, 2018)]().
 
 Takes two arguments: the dirichlet mixing parameter ```gamma```, and a log prior function ```prior``` on the number of clusters. ```gamma``` defaults to 1, and the prior defaults to ```poisson(mu=4)```.
