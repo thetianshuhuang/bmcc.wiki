@@ -24,7 +24,7 @@ library(bmcc)
 library(reticulate)
 ```
 
-### Data Types
+## Data Types
 
 **NOTE**: The R package is a ```reticulate``` wrapper around the Python ```bmcc``` module. See the [reticulate documentation](https://rstudio.github.io/reticulate/) for help with Reticulate.
 
