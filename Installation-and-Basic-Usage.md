@@ -28,7 +28,7 @@ library(reticulate)
 
 **NOTE**: The R package is a ```reticulate``` wrapper around the Python ```bmcc``` module. See the [reticulate documentation](https://rstudio.github.io/reticulate/) for help with Reticulate.
 
-Datasets should be an array with two dimensions, where each row is a data point. Arrays should be numpy arrays with data type float64, in contiguous C order.
+Datasets should be an array with two dimensions, where each row is a data point. The data matrix should be centered. Arrays should be numpy arrays with data type float64, in contiguous C order.
 
 - Python: ```data = np.array(<source>, dtype=np.float64)```
 - R/reticulate: ```data = np_array(<source>, dtype="float64", order="C")```
