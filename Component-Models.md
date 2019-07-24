@@ -1,5 +1,3 @@
-# Component Models
-
 ## SymmetricNormal
 
 A symmetric normal component model; not so useful for real-world data, but a useful point of comparison between more general Bayesian methods and conventional clustering algorithms that implicitly assume component symmetry such as K-means.
