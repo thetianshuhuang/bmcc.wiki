@@ -76,3 +76,5 @@ res$matrices(plot = TRUE)
 # Plot clustering
 res$clustering(plot = TRUE)
 ```
+
+![](https://github.com/thetianshuhuang/bmcc/blob/master/preview/matrices.png)
