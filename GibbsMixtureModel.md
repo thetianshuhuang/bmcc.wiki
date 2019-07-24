@@ -1,8 +1,9 @@
 # GibbsMixtureModel -- Gibbs Sampler for Bayesian Mixture Models
+Currently, only collapsed gibbs samplers are implemented. Is is possible to extend this to a general gibbs sampler using the API (documentation todo), but for now, the core library only implements collapsed gibbs.
 
 ## Models
 
-The Gibbs sampler takes two models: a mixture model, and a component model. Currently, two component models and three component models are implemented.
+The Gibbs sampler takes two models: a mixture model, and a component model. Currently, two component models and three component models are implemented. These models must be initialized before being passed to GibbsMixtureModel.
 
 Component Models:
 - [Wishart-Distributed Normal]()
@@ -14,9 +15,8 @@ Mixture Models:
 - [Hybrid Model]()
 
 ## Using the Gibbs Sampler
-Currently, only collapsed gibbs samplers are implemented. Is is possible to extend this to a general gibbs sampler using the API (documentation todo), but for now, the core library only implements collapsed gibbs.
 
-The GibbsMixtureModel gibbs sampler takes 5 arguments: the dataset, the models created previously, an initial assignment vector (usually assigning all points to the same cluster), and a thinning factor. If the thinning factor is 1, all samples are kept; otherwise, only one sample out of every ```thinning``` samples are kept, with the rest being immediately discarded.
+The ```GibbsMixtureModel``` gibbs sampler takes 5 arguments: the dataset, the two models as discussed above, an initial assignment vector (usually assigning all points to the same cluster), and a thinning factor. If the thinning factor is 1, all samples are kept; otherwise, only one sample out of every ```thinning``` samples are kept, with the rest being immediately discarded.
 
 **Python**:
 ```python
