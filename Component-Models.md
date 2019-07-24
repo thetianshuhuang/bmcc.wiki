@@ -22,7 +22,7 @@ Multivariate normal components, with component covariances sampled from a Wishar
 
 Takes a single parameter, ```df```, which indicates the Wishart degrees of freedom. Note that we must have ```df >= dim```.
 
-The scale matrix for the Wishart distribution is ```1/df * Cov^-1(data)```, as specified by [Miller & Harrison, 2018](References#2-miller--harrison-2018).
+The scale matrix for the Wishart distribution is ```1/df * Cov^-1(data)```.
 
 **Python**:
 ```python
