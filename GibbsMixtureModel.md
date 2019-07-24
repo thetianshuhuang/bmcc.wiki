@@ -6,13 +6,13 @@ Currently, only collapsed gibbs samplers are implemented. Is is possible to exte
 The Gibbs sampler takes two models: a mixture model, and a component model. Currently, two component models and three component models are implemented. These models must be initialized before being passed to GibbsMixtureModel.
 
 Component Models:
-- [Symmetric Normal components](https://github.com/thetianshuhuang/bmcc/wiki/Component-Models#symmetricnormal)
-- [Wishart-Distributed Normal](https://github.com/thetianshuhuang/bmcc/wiki/Component-Models#normalwishart)
+- [Symmetric Normal components](Component-Models#symmetricnormal)
+- [Wishart-Distributed Normal](Component-Models#normalwishart)
 
 Mixture Models:
-- [DPM](https://github.com/thetianshuhuang/bmcc/wiki/Mixture-Models#dpm-dirichlet-process-mixture-model)
-- [MFM](https://github.com/thetianshuhuang/bmcc/wiki/Mixture-Models#mfm-mixture-of-finite-mixtures)
-- [Hybrid Model](https://github.com/thetianshuhuang/bmcc/wiki/Mixture-Models#hybrid-dpm--mfm-hybrid)
+- [DPM](Mixture-Models#dpm-dirichlet-process-mixture-model)
+- [MFM](Mixture-Models#mfm-mixture-of-finite-mixtures)
+- [Hybrid Model](Mixture-Models#hybrid-dpm--mfm-hybrid)
 
 ## Using the Gibbs Sampler
 
@@ -74,7 +74,7 @@ close(pb)
 
 ## Getting the Results
 
-Analyze results using the ```select_lstsq``` method, which returns a [```LstsqResult``` object](https://github.com/thetianshuhuang/bmcc/wiki/LstsqResult):
+Analyze results using the ```select_lstsq``` method, which returns a [```LstsqResult``` object](LstsqResult):
 
 **Python**:
 ```python
