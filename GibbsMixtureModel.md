@@ -72,3 +72,32 @@ for(i in 1:5000) {
 close(pb)
 ```
 
+## Getting the Results
+
+Analyze results using the ```select_lstsq``` method, which returns a [```LstsqResult``` object]():
+
+**Python**:
+```python
+res = sampler.select_lstsq(burn_in=100)
+```
+
+**R**:
+```R
+res <- sampler$select_lstsq(burn_in = 100L)
+```
+
+Alternatively, results can be manually obtained by referencing the ```hist``` attribute of the ```GibbsMixtureModel``` object:
+
+**Python**:
+```python
+hist = sampler.hist
+hist[0]  # should be a single sample
+```
+
+**R**:
+```R
+hist <- sampler$hist
+hist[0,]  # should be a single sample
+```
+
+
