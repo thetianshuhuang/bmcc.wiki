@@ -26,11 +26,11 @@ res = sampler.select_lstsq(burn_in=100)
 
 **R**:
 
-``R
+```R
 res <- LstsqResult(sampler$data, sampler$hist, burn_in=100L)
 # is equivalent to
 res <- sampler$select_lstsq(burn_in=100L)
-``
+```
 
 On initialization, the LstsqResult object will compute the least squares clustering [(Dahl, 2006)]() given the history. This exposes the following attributes:
 - ```num_clusters```: trace of the number of clusters across the sampler history
