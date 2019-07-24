@@ -1,5 +1,3 @@
-# Built-in Mixture Models
-
 ## DPM: Dirichlet Process Mixture Model
 
 See [(Neal, 2000)]().
