@@ -6,6 +6,7 @@ David B. Dahl (2006), "Model-Based Clustering for Expression Data via a Dirichle
 
 ### Jain, Neal, 2004
 Sonia Jain, Radford M. Neal (2004), "A Split-Merge Markov Chain Monte Carlo Procedure for the Dirichlet Process Mixture Model". Journal of Computational and Graphical Statistics, Vol 13, Issue 1.
+[[PDF]](https://pdfs.semanticscholar.org/4e82/e29d7ebbec9775cfe8f9a9ccdcf8e7b869aa.pdf)
 
 ### McAuliffe et. al., 2006
 
