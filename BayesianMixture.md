@@ -7,7 +7,7 @@ The Gibbs sampler takes a sampler and two models (a mixture model and a componen
 
 Samplers:
 - [Gibbs](Samplers#gibbs)
-- [Split Merge](Samplers#splitmerge)
+- [Split Merge](Samplers#split-merge)
 
 Component Models:
 - [Symmetric Normal components](Component-Models#symmetricnormal)
