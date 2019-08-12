@@ -2,10 +2,11 @@
 
 ## Basic Usage
 - [Installation](Installation-and-Basic-Usage)
-- [Using the Mixture Model](GibbsMixtureModel)
+- [Using the Mixture Model](BayesianMixture)
 - [Analyzing Results](LstsqResult)
 
-## Models
+## Models & Samplers
+- [Samplers](Samplers)
 - [Component Models](Component-Models)
 - [Mixture Models](Mixture-Models)
 
