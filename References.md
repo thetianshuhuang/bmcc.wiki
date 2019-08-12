@@ -1,14 +1,11 @@
-### Neal, 2000
+### Dahl, 2006
 
-Radford M. Neal (2000), "Markov Chain Sampling Methods for Dirichlet Process Mixture Models". Journal of Computational and Graphical Statistics, Vol. 9, No. 2.
+David B. Dahl (2006), "Model-Based Clustering for Expression Data via a Dirichlet Process Mixture Model". Bayesian Inference for Gene Expression and Proteomics.
 
-[[PDF]](http://www.stat.columbia.edu/npbayes/papers/neal_sampling.pdf)
+[[PDF]](https://dahl.byu.edu/papers/dahl-2006.pdf)
 
-### Miller & Harrison, 2018
-
-Jeffrey W. Miller, Matthew T. Harrison (2018), "Mixture Models with a Prior on the Number of Components". Journal of the American Statistical Association, Vol. 113, Issue 521.
-
-[[arXiv]](https://arxiv.org/abs/1502.06241)
+### Jain, Neal, 2004
+Sonia Jain, Radford M. Neal (2004), "A Split-Merge Markov Chain Monte Carlo Procedure for the Dirichlet Process Mixture Model". Journal of Computational and Graphical Statistics, Vol 13, Issue 1.
 
 ### McAuliffe et. al., 2006
 
@@ -16,8 +13,14 @@ Jon D. McAuliffe, David M. Blei, Michael I. Jordan (2006), "Nonparametric empiri
 
 [[PDF]](https://people.eecs.berkeley.edu/~jordan/papers/675.pdf)
 
-### Dahl, 2006
+### Miller & Harrison, 2018
 
-David B. Dahl (2006), "Model-Based Clustering for Expression Data via a Dirichlet Process Mixture Model". Bayesian Inference for Gene Expression and Proteomics.
+Jeffrey W. Miller, Matthew T. Harrison (2018), "Mixture Models with a Prior on the Number of Components". Journal of the American Statistical Association, Vol. 113, Issue 521.
 
-[[PDF]](https://dahl.byu.edu/papers/dahl-2006.pdf)
+[[arXiv]](https://arxiv.org/abs/1502.06241)
+
+### Neal, 2000
+
+Radford M. Neal (2000), "Markov Chain Sampling Methods for Dirichlet Process Mixture Models". Journal of Computational and Graphical Statistics, Vol. 9, No. 2.
+
+[[PDF]](http://www.stat.columbia.edu/npbayes/papers/neal_sampling.pdf)
