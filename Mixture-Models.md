@@ -1,10 +1,10 @@
 ## DPM: Dirichlet Process Mixture Model
 
-See [(Neal, 2000)](https://github.com/thetianshuhuang/bmcc/wiki/References#1-neal-2000).
+See [(Neal, 2000)](References#neal-2000).
 
 Takes four arguments: the initial dirichlet parameter ```alpha```, a boolean ```use_eb``` indicating whether empirical bayes updates should be used, and a start threshold ```eb_threshold``` and convergence threshold ```convergence``` for empirical bayes updates (these values ignored if ```use_eb=False```).
 
-Empirical bayes updates on alpha are implemented according to the procedure given by [(McAuliffe et. al., 2006)](References#3-mcauliffe-et-al-2006)
+Empirical bayes updates on alpha are implemented according to the procedure given by [(McAuliffe et. al., 2006)](References#mcauliffe-et-al-2006)
 
 **Python**:
 ```python
@@ -19,7 +19,7 @@ mixture_model <- DPM(
 ```
 
 ## MFM: Mixture of Finite Mixtures
-See [(Miller & Harrison, 2018)](References#2-miller--harrison-2018).
+See [(Miller & Harrison, 2018)](References#miller--harrison-2018).
 
 Takes two arguments: the dirichlet mixing parameter ```gamma```, and a log prior function ```prior``` on the number of clusters. ```gamma``` defaults to 1, and the prior defaults to ```poisson(mu=4)```.
 **NOTE**: Make sure that the prior is given in log form!
