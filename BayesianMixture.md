@@ -1,9 +1,13 @@
-# GibbsMixtureModel: Gibbs Sampler for Bayesian Mixture Models
+# BayseianMixture: Gibbs Sampler for Bayesian Mixture Models
 Currently, only collapsed gibbs samplers are implemented. Is is possible to extend this to a general gibbs sampler using the API (documentation todo), but for now, the core library only implements collapsed gibbs.
 
 ## Models
 
-The Gibbs sampler takes two models: a mixture model, and a component model. Currently, two component models and three component models are implemented. These models must be initialized before being passed to GibbsMixtureModel.
+The Gibbs sampler takes a sampler and two models (a mixture model and a component model). Currently, two samplers, two component models, and three component models are implemented. These models must be initialized before being passed to BayesianMixture.
+
+Samplers:
+- [Gibbs](Samplers#gibbs)
+- [Split Merge](Samplers#splitmerge)
 
 Component Models:
 - [Symmetric Normal components](Component-Models#symmetricnormal)
@@ -22,6 +26,7 @@ The ```GibbsMixtureModel``` gibbs sampler takes 5 arguments: the dataset, the tw
 ```python
 sampler = bmcc.GibbsMixtureModel(
     data=data,
+    sampler=bmcc.gibbs,
     component_model=component_model,
     mixture_model=mixture_model,
     assignments=np.zeros(1000).astype(np.uint16),
@@ -32,6 +37,7 @@ sampler = bmcc.GibbsMixtureModel(
 ```R
 sampler <- GibbsMixtureModel(
     data = data,
+    sampler = gibbs
     component_model = component_model,
     mixture_model = mixture_model,
     assignments = np_array(rep(0, 1000), dtype="uint16"),
