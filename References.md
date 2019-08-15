@@ -10,7 +10,7 @@ Sonia Jain, Radford M. Neal (2004), "A Split-Merge Markov Chain Monte Carlo Proc
 
 ### McAuliffe et. al., 2006
 
-Jon D. McAuliffe, David M. Blei, Michael I. Jordan (2006), "Nonparametric empirical Bayes for the Dirichlet process mixture model". Statistics and Computing, Vol. 16, Issue 1.\
+Jon D. McAuliffe, David M. Blei, Michael I. Jordan (2006), "Nonparametric empirical Bayes for the Dirichlet process mixture model". Statistics and Computing, Vol. 16, Issue 1.
 
 [[PDF]](https://people.eecs.berkeley.edu/~jordan/papers/675.pdf)
 
